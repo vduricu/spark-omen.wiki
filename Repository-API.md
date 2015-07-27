@@ -236,4 +236,44 @@ API used for the publish command.
 }
 ```
 
+# Unpublish
+
+API used for the unpublishing project and/or version command.
+
+## Project
+   * Description: Unpublishes the current project from the repository, together with all the versions
+   * URL: /api/v1/unpublish/project
+   * Type: DELETE
+   * Request:
+```javascript
+{
+    "name": "Project Name",
+    "token": "UUID"
+}
+```
+   * Response: Returns the status of the request or an error message
+```javascript
+{
+  "status": "ok"
+}
+```
+
+## Project
+   * Description: Unpublishes the given project version from the repository.
+   * URL: /api/v1/unpublish/version
+   * Type: DELETE
+   * Request:
+```javascript
+{
+    "name": "Project Name",
+    "version": "1.0.1",
+    "token": "UUID"
+}
+```
+   * Response: Returns the status of the request or an error message
+```javascript
+{
+  "status": "ok"
+}
+```
 
